@@ -46,7 +46,7 @@ BankSystem/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YourUserName/BankSystem.git
+git clone https://github.com/hamo229/Bank-System.git
 cd BankSystem/src
 
 
